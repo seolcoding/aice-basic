@@ -31,9 +31,20 @@ ol.how{margin:0;padding-left:22px} ol.how li{margin:4px 0}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:16px}
 .shots figure{margin:0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}
 .shots figcaption{font-size:14px;color:var(--sub);margin-top:6px}
+.rule{width:100%;border-collapse:collapse;min-width:0}
+.rule th{width:120px;background:var(--cream);font-size:15px;white-space:nowrap;vertical-align:top}
+.rule td,.rule th{padding:12px 16px;border-bottom:1px solid var(--line)}
+.rule tr:last-child td,.rule tr:last-child th{border-bottom:0}
+.rule .ok{font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.facts .card ul{margin:0;padding-left:20px}.facts .card li{margin:6px 0;font-size:15px}
+.facts .card h3{margin-bottom:8px}
+.score{width:100%;border-collapse:collapse;min-width:0;margin-top:8px}
+.score th,.score td{padding:7px 10px;font-size:14px;border-bottom:1px solid var(--line);text-align:left}
+.src{font-size:14px;color:var(--sub);margin-top:14px}.src a{color:var(--acc)}
 </style></head><body><main>
 <h1>AICE Basic 학습지</h1>
-<p class="lead">AIDU 설치, 교안, 퀴즈, 모의고사를 이 화면에서 모두 엽니다.</p>
+<p class="lead">AIDU 설치, 교안, 퀴즈, 모의고사, 시험 안내를 이 화면에서 모두 봅니다.</p>
 
 <h2 id="aidu">수업 전 준비 · AIDU 설치</h2>
 <div class="prep">
@@ -49,6 +60,14 @@ ol.how{margin:0;padding-left:22px} ol.how li{margin:4px 0}
 <figure><img src="img/aidu-home.png" alt="AIDU를 실행한 첫 화면. 위에 새로운 작업 만들기, 그 아래 테이블 데이터 학습 버튼이 있다" loading="lazy"><figcaption>② 설치 확인: AIDU를 실행하면 나오는 첫 화면</figcaption></figure>
 </div>
 </div>
+
+<h2 id="rule">시험 중 지킬 것</h2>
+<div class="tw"><table class="rule"><tbody>
+<tr><th>원칙</th><td>응시 중 일체의 참고 자료 및 도구 활용 불가</td></tr>
+<tr><th>활용 불가</th><td>Basic 교재, 인터넷 검색, 휴대폰, 메신저, SNS, 본인이 정리한 노트/블로그/메모장 등</td></tr>
+<tr><th>활용 가능</th><td class="ok">PC에 탑재된 계산기</td></tr>
+</tbody></table></div>
+<p class="note">AICE Basic의 부정행위 기준입니다. 시험 중에는 이 사이트와 교안도 볼 수 없습니다.</p>
 
 <h2>교안</h2>
 <div class="cards">
@@ -72,4 +91,45 @@ ol.how{margin:0;padding-left:22px} ol.how li{margin:4px 0}
 <tr class="g"><th colspan="6">공식 샘플문항</th></tr><tr><td class="s">공식1회</td><td>고객별 콘텐츠 취향 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSfa9b86nbHQvb5Pf4SLvylxkfpZ70hot21TKBohaG-mSN4l8g/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D1%ED%9A%8C/moviegenre.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D1%ED%9A%8C/%EA%B3%B5%EC%8B%9D1%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D1%ED%9A%8C/%EA%B3%B5%EC%8B%9D1%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">공식2회</td><td>고객별 콘텐츠 취향 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSdIef73OaygDpQd0KUsgrZmUM2ZHd3-g9_v_lSEsFNGgYxofw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D2%ED%9A%8C/moviegenre.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D2%ED%9A%8C/%EA%B3%B5%EC%8B%9D2%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D2%ED%9A%8C/%EA%B3%B5%EC%8B%9D2%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">공식3회</td><td>고객별 콘텐츠 취향 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSeeBwTI24PpB2AqwyFlUPNw5Jf2ZuLUkcB_uPa_j_dQ6sK-rw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D3%ED%9A%8C/moviegenre.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D3%ED%9A%8C/%EA%B3%B5%EC%8B%9D3%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D3%ED%9A%8C/%EA%B3%B5%EC%8B%9D3%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">공식4회</td><td>통신 이용 요금 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSdRwO9HTZfBzor8Ga3MmKDJAv3NyfRzXgpKoaZgEutGSPv48Q/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D4%ED%9A%8C/amount.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D4%ED%9A%8C/%EA%B3%B5%EC%8B%9D4%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D4%ED%9A%8C/%EA%B3%B5%EC%8B%9D4%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">공식5회</td><td>통신 이용 요금 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSfAlOquVFOAzbR_WjOoLxfdv-H7iT6Z9NN6TuT2sHlrhkfnPw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D5%ED%9A%8C/amount.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D5%ED%9A%8C/%EA%B3%B5%EC%8B%9D5%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D5%ED%9A%8C/%EA%B3%B5%EC%8B%9D5%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">공식6회</td><td>통신 이용 요금 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSfFdYuCX_BCF418yKNKF1ws2qLBeVZveugoUrxGnRykTDwcSw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D6%ED%9A%8C/amount.csv" download>데이터</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D6%ED%9A%8C/%EA%B3%B5%EC%8B%9D6%ED%9A%8C_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EA%B3%B5%EC%8B%9D6%ED%9A%8C/%EA%B3%B5%EC%8B%9D6%ED%9A%8C_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr class="g"><th colspan="6">연습</th></tr><tr><td class="s">연습1</td><td>심장병 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSfuZtH4xafzE2mNTtfl1q-RZypwlVNwkMo4igneBgkZ9lXmzg/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B51/heart_nan.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B51/%EC%97%B0%EC%8A%B51_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B51/%EC%97%B0%EC%8A%B51_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">연습2</td><td>와인 품질 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLScCJYkohABDcTiVhFJq3o1erERpfdkgnKTYtPyZZzmHxPTSZA/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B52/winequality_red_nan.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B52/%EC%97%B0%EC%8A%B52_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B52/%EC%97%B0%EC%8A%B52_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">연습3</td><td>은행 고객 이탈 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSe9J19AGUDu4EmNt8ADVKxUgL8VTPHwaCj6fZGC_fPzYMQ7lA/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B53/Churn_Modeling_nan.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B53/%EC%97%B0%EC%8A%B53_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B53/%EC%97%B0%EC%8A%B53_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">연습4</td><td>학생 성적 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSezqyci5he-MiMwvCjHqJknBa9PhrsAuGu-93EFylJrIhu0Sw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B54/StudentPerformanceFactors.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B54/%EC%97%B0%EC%8A%B54_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%97%B0%EC%8A%B54/%EC%97%B0%EC%8A%B54_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr class="g"><th colspan="6">실전</th></tr><tr><td class="s">실전1</td><td>퇴사여부 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSe71sNDOz5aKmRK8MmscVSZAMG8deXjd9NmBgvaHxE9mOkl-A/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%841/HR_Employee_Data.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%841/%EC%8B%A4%EC%A0%841_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%841/%EC%8B%A4%EC%A0%841_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr><tr><td class="s">실전2</td><td>자동차 가격 예측</td><td><a class="b p" href="https://docs.google.com/forms/d/e/1FAIpQLSeVJ-el9M0kcqayihHGxigDGPFU-lpVrhkumCOsdxXZsXF3Iw/viewform" target="_blank" rel="noopener">응시하기</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%842/car_price_data.csv" download>데이터</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%842/%EC%8B%A4%EC%A0%842_%EB%AC%B8%EC%A0%9C.pdf" target="_blank" rel="noopener">문제지</a></td><td><a class="b " href="mock/%EC%8B%A4%EC%A0%842/%EC%8B%A4%EC%A0%842_%ED%95%B4%EC%84%A4.pdf" target="_blank" rel="noopener">해설</a></td></tr>
 </tbody></table></div>
 <p class="note">같은 주제의 세트는 같은 데이터를 씁니다.</p>
+
+<h2 id="exam">시험 안내</h2>
+<div class="facts">
+<div class="card"><h3>점수와 합격</h3><ul>
+<li>15문항을 60분 동안 풉니다.</li>
+<li>100점 만점에 <b>80점 이상</b>이면 합격입니다.</li>
+<li><b>부분 점수는 없습니다.</b> 한 문항은 맞으면 전부, 틀리면 0점입니다.</li>
+<li>시험은 60분 한 번으로 끝납니다. 「시험 제출」을 누르거나 시간이 끝나면 그때까지 쓴 답이 최종 제출됩니다.</li>
+</ul>
+<table class="score"><thead><tr><th>영역</th><th>문항</th><th>배점</th></tr></thead><tbody>
+<tr><td>탐색적 데이터 분석</td><td>5</td><td>30점</td></tr>
+<tr><td>데이터 전처리</td><td>5</td><td>30점</td></tr>
+<tr><td>인공지능 모델링</td><td>2</td><td>16점</td></tr>
+<tr><td>모델 성능평가</td><td>3</td><td>24점</td></tr>
+</tbody></table></div>
+<div class="card"><h3>답을 적을 때</h3><ul>
+<li><b>소수점 자리 수</b>를 문제의 지시대로 맞춥니다. 예: 반올림하여 소수점 네 번째 자리까지 → 0.9536</li>
+<li>끝자리 0도 적습니다. 두 자리까지 쓰라는 문제에서 13.80을 13.8로 쓰면 틀립니다.</li>
+<li>「정수로」, 「00.00k 형태로」처럼 형식이 문항마다 다릅니다. 답을 적기 전에 (예: …)를 다시 봅니다.</li>
+<li>문제에 나온 전처리와 알고리즘, 파라미터만 씁니다. 모든 모델을 학습할 필요는 없습니다.</li>
+<li>가공한 데이터는 「데이터셋명_processed」라는 이름으로 저장됩니다. 뒤 문항에서 이 데이터를 씁니다.</li>
+</ul></div>
+<div class="card"><h3>시험 화면에서</h3><ul>
+<li>시험에 쓰는 데이터는 시험이 시작되면 자동으로 준비됩니다. 따로 가져오지 않습니다.</li>
+<li>시험지 위쪽에 Restart와 Reset 버튼이 있습니다. Restart는 가공한 데이터는 두고 모델링만 끝내고, Reset은 모든 데이터를 처음으로 되돌립니다. 두 버튼 모두 이미 쓴 답은 지우지 않습니다.</li>
+<li>모델 성능 값은 실행할 때마다 조금 다를 수 있습니다. 실제 시험에서는 이 차이를 고려한 안내가 나옵니다.</li>
+<li>시험지가 15초 넘게 열리지 않거나 흰 화면이면 F5로 새로고침합니다. 브라우저가 꺼지면 다시 접속해 이어서 풉니다.</li>
+<li>크롬의 자동 번역과 팝업 차단은 끕니다. 자동 번역이 켜져 있으면 문제가 번역되어 이상하게 보일 수 있습니다.</li>
+</ul></div>
+<div class="card"><h3>알아 두면 좋은 것</h3><ul>
+<li>시험 중에는 화장실에 갈 수 없습니다. 답을 최종 제출했다면 시간이 남아도 나갈 수 있습니다.</li>
+<li>시험 중 메모와 메모장도 쓸 수 없습니다.</li>
+<li>결과는 응시일 2주 뒤 토요일 오전 9시에 AICE 홈페이지에서 확인합니다. 틀린 문제의 정답은 공개되지 않습니다.</li>
+<li>자격증에는 유효기간이 없습니다.</li>
+<li>부정행위로 판단되면 결과가 무효가 되고 최대 3년 동안 응시가 제한될 수 있습니다.</li>
+</ul></div>
+</div>
+<p class="src">AICE 공식 안내를 정리한 것입니다(2026년 11월 10일 확인). 온라인 정기시험 기준이며, 특별시험의 접속 방법과 진행은 당일 안내를 따릅니다.
+<a href="https://aice.study/info/aice/basic" target="_blank" rel="noopener">AICE Basic 소개</a> ·
+<a href="https://aice.study/certi/examGuide" target="_blank" rel="noopener">수험자 가이드</a> ·
+<a href="https://aice.study/board/faq/list" target="_blank" rel="noopener">자주 묻는 질문</a></p>
 </main></body></html>

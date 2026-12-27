@@ -96,6 +96,12 @@ h1 mark{color:var(--ink);background:linear-gradient(var(--apricot),var(--apricot
 .score th:first-child,.score td:first-child{text-align:left;color:var(--text)}
 .score thead th{font-weight:600;border-bottom:2px solid var(--ink)}
 
+.survey{display:grid;gap:24px clamp(24px,4vw,56px);align-items:center}
+.survey .qr{display:block;width:min(260px,72vw);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.survey .qr img{width:100%;image-rendering:pixelated}
+.survey p{color:var(--ink);font-weight:500;max-width:26em}
+.survey .btn.k{margin-top:20px}
+
 .foot{border-top:1px solid var(--line);padding-block:28px 48px;font-size:.9375rem;color:var(--muted)}
 .foot ul{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:4px}
 .foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--deep);font-weight:600;text-underline-offset:4px}
@@ -105,6 +111,7 @@ h1 mark{color:var(--ink);background:linear-gradient(var(--apricot),var(--apricot
   h1{font-size:clamp(4rem,6.6vw,7rem)}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .survey{grid-template-columns:auto minmax(0,1fr)}
   .rule>div{grid-template-columns:7.5rem minmax(0,1fr);gap:24px;align-items:baseline}
 }
 @media (min-width:960px){
@@ -133,6 +140,7 @@ h1 mark{color:var(--ink);background:linear-gradient(var(--apricot),var(--apricot
 <li><a href="#mock">모의고사 푸는 순서</a></li>
 <li><a href="#rule">시험 중 지킬 것</a></li>
 <li><a href="#exam">시험 안내</a></li>
+<li><a href="#survey">만족도조사</a></li>
 </ul></nav>
 </div>
 <div class="go">
@@ -145,6 +153,7 @@ h1 mark{color:var(--ink);background:linear-gradient(var(--apricot),var(--apricot
 <li><a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLSfKFGBwk9pCtCzRSIQz2E6Cd5J56IoEmPy--kuehWbMK_5Dcg/viewform" target="_blank" rel="noopener"><span class="num" aria-hidden="true">3</span><div><h3>실전1</h3><p>퇴사여부 예측</p></div><span class="btn">응시하기</span></a></li>
 <li><a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLSdtT3ZfX1Y7iUNhNJ8KXBeZfemVpNR6ZHC8goohr1mrqkHZtA/viewform" target="_blank" rel="noopener"><span class="num" aria-hidden="true">4</span><div><h3>실전2</h3><p>자동차 가격 예측</p></div><span class="btn">응시하기</span></a></li>
 </ol>
+<a class="row" href="https://forms.gle/ViA8dabZLzCMwkQq8" target="_blank" rel="noopener"><div><h2>만족도조사</h2><p>교육을 마치며 참여해 주세요.</p></div><span class="btn">참여하기</span></a>
 </div>
 </div></section>
 
@@ -215,6 +224,15 @@ h1 mark{color:var(--ink);background:linear-gradient(var(--apricot),var(--apricot
 <li>결과는 응시일 2주 뒤 토요일 오전 9시에 AICE 홈페이지에서 확인합니다.</li>
 <li>부정행위는 결과 무효, 최대 3년 응시 제한입니다.</li>
 </ul></div>
+</div>
+</div></section>
+
+<section class="sec paper" id="survey"><div class="wrap split">
+<h2>만족도조사</h2>
+<div class="survey">
+<a class="qr" href="https://forms.gle/ViA8dabZLzCMwkQq8" target="_blank" rel="noopener"><img src="img/survey-qr.png" alt="만족도조사 QR 코드" width="740" height="740"></a>
+<div><p>교육을 마치며 만족도조사에 참여해 주세요. 휴대폰 카메라로 QR 코드를 찍거나 아래 버튼을 누르세요.</p>
+<a class="btn k" href="https://forms.gle/ViA8dabZLzCMwkQq8" target="_blank" rel="noopener">만족도조사 참여하기</a></div>
 </div>
 </div></section>
 </main>
